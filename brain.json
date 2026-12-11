@@ -18,8 +18,8 @@
     "slug": "2026-12-10-3-honest-products-for-dark-circles-and-puffy-eyes---tes",
     "psychology": "honest_con_trick",
     "design_style": "minimal_bold",
-    "festival_active": false,
-    "festival_name": ""
+    "festival_active": true,
+    "festival_name": "Christmas"
   },
   "strategy": {
     "active_categories": [
@@ -79,7 +79,25 @@
   },
   "festivals": {
     "check_days_ahead": 14,
-    "upcoming": [],
+    "upcoming": [
+      {
+        "name": "Christmas",
+        "month": 12,
+        "day": 25,
+        "religion": "Christian",
+        "categories": [
+          "skincare",
+          "perfume"
+        ],
+        "theme": "christmas",
+        "colors": [
+          "#006400",
+          "#FF0000",
+          "#FFD700"
+        ],
+        "days_until": 14
+      }
+    ],
     "calendar": [
       {
         "name": "Makar Sankranti",
@@ -300,7 +318,7 @@
     "open_graph": true
   },
   "performance": {
-    "total_posts": 61,
+    "total_posts": 60,
     "days_running": 60,
     "best_post": "",
     "best_category": "makeup",
@@ -848,5 +866,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-10T17:00:06.754062"
+  "last_updated": "2026-12-11T07:45:06.112252"
 }
