@@ -95,7 +95,7 @@
           "#FF0000",
           "#FFD700"
         ],
-        "days_until": 13
+        "days_until": 12
       }
     ],
     "calendar": [
@@ -318,10 +318,10 @@
     "open_graph": true
   },
   "performance": {
-    "total_posts": 61,
+    "total_posts": 60,
     "days_running": 60,
     "best_post": "",
-    "best_category": "makeup",
+    "best_category": "skincare",
     "best_psychology": "honest_con_trick",
     "log": [
       {
@@ -866,5 +866,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-12T17:03:16.715303"
+  "last_updated": "2026-12-13T06:01:41.331523"
 }
