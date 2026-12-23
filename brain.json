@@ -95,7 +95,7 @@
           "#FF0000",
           "#FFD700"
         ],
-        "days_until": 3
+        "days_until": 2
       },
       {
         "name": "New Year",
@@ -112,7 +112,7 @@
           "#1a1a1a",
           "#FFD700"
         ],
-        "days_until": 9
+        "days_until": 8
       }
     ],
     "calendar": [
@@ -335,7 +335,7 @@
     "open_graph": true
   },
   "performance": {
-    "total_posts": 61,
+    "total_posts": 60,
     "days_running": 60,
     "best_post": "",
     "best_category": "skincare",
@@ -883,5 +883,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-23T08:55:36.013897"
+  "last_updated": "2026-12-23T20:51:26.703847"
 }
