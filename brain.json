@@ -95,7 +95,7 @@
           "#1a1a1a",
           "#FFD700"
         ],
-        "days_until": 4
+        "days_until": 2
       }
     ],
     "calendar": [
@@ -318,7 +318,7 @@
     "open_graph": true
   },
   "performance": {
-    "total_posts": 61,
+    "total_posts": 60,
     "days_running": 60,
     "best_post": "",
     "best_category": "skincare",
@@ -866,5 +866,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-28T10:00:04.139522"
+  "last_updated": "2026-12-29T00:16:37.317999"
 }
